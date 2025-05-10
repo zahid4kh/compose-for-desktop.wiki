@@ -9,7 +9,7 @@ Welcome to the Compose for Desktop Wizard wiki! This tool helps you generate pro
 - [Architecture](Architecture) - How the generator works
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 
-![wizard screenshot](https://github.com/user-attachments/assets/9060fb48-b94f-43b5-b7dd-ad07e9628543)
+![screenshot](https://github.com/user-attachments/assets/a8187195-15fe-4a35-ac7a-fe22ce04fe04)
 
 - **[Try the Generator](https://zahid4kh.github.io/compose-for-desktop/)**
 - **[Repository](https://github.com/zahid4kh/compose-for-desktop)**
