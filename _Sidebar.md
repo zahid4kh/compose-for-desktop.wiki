@@ -1,5 +1,5 @@
 # Content
 
 - [Home](Home)
-- [Architecture Overview](Architecture)
+- [Architecture](Architecture)
 - [Troubleshooting](Troubleshooting)
