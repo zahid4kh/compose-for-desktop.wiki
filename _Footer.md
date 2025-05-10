@@ -1,0 +1,3 @@
+📦 [Generator](https://zahid4kh.github.io/compose-for-desktop/) | 📚 [Wiki Home](Home) | 💻 [Repository](https://github.com/zahid4kh/compose-for-desktop) | 🐛 [Report Issue](https://github.com/zahid4kh/compose-for-desktop/issues)
+
+© 2025 Compose for Desktop Wizard | Licensed under [Apache 2.0](https://github.com/zahid4kh/compose-for-desktop/blob/main/LICENSE.txt) | Made with ❤️ for the Kotlin/Desktop Developer Community
