@@ -6,7 +6,7 @@ Welcome to the Compose for Desktop Wizard wiki! This tool helps you generate pro
 ## Content
 
 - Home - this page
-- [Architecture Overview](Architecture) - How the generator works
+- [Architecture](Architecture) - How the generator works
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
 
 ![wizard screenshot](https://github.com/user-attachments/assets/9060fb48-b94f-43b5-b7dd-ad07e9628543)
