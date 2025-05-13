@@ -11,7 +11,7 @@ Welcome to the Compose for Desktop Wizard wiki! This tool helps you generate pro
 
 ![screenshot](https://github.com/user-attachments/assets/a8187195-15fe-4a35-ac7a-fe22ce04fe04)
 
-- **[Try the Generator](https://zahid4kh.github.io/compose-for-desktop/)**
+- **[Try the Generator](https://composefordesktop.vercel.app/)**
 - **[Repository](https://github.com/zahid4kh/compose-for-desktop)**
 
 ## About Compose for Desktop
