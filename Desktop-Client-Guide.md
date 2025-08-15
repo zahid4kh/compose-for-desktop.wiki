@@ -10,6 +10,8 @@ See the **[Installation Guide](Installation)** for detailed setup instructions.
 
 The desktop client features an organized, simple and responsive interface with several configuration sections:
 
+![desktop-dark-mode](https://github.com/user-attachments/assets/cb32049a-4adb-442f-9af8-3d74775db9e7)
+
 ### Header Section
 - **Application title** and branding
 - **Theme toggle** between light and dark modes  
