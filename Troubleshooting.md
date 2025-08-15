@@ -1,6 +1,6 @@
 # Troubleshooting
 
-This page helps you solve common issues with the Compose for Desktop Wizard and generated projects that occurred so far.
+This page helps you solve common issues with the Compose for Desktop Wizard and generated projects that have occurred so far.
 
 ---
 
@@ -16,7 +16,7 @@ The official Compose for Desktop `packageReleaseDeb` task generated `.desktop` f
 
 - **Missing `StartupWMClass` parameter** - Linux window managers couldn't associate running windows with desktop entries
 - **`Name` parameter** - Apps showed `mainClass`'s name instead of actual app names
-- **Result**: After installing, app's icon was generic "settings wrench" icon instead of proper app icons in dock/taskbar
+- **Result**: After installing, the app's icon was a generic "settings wrench" icon instead of proper app icons in the dock/taskbar
 
 #### **Root Cause Analysis**
 
@@ -39,20 +39,20 @@ Added custom Gradle tasks to post-process `.deb` packages:
 
 1. **`addStartupWMClassToDebDynamic`** - Automatically fixes `.desktop` files by:
 
-   - Extracting the built `.deb` package
-   - Modifying the desktop entry to include proper `StartupWMClass` and `Name` values
-   - Rebuilding the package with correct metadata
+    - Extracting the built `.deb` package
+    - Modifying the desktop entry to include proper `StartupWMClass` and `Name` values
+    - Rebuilding the package with correct metadata
 
 2. **`packageDebWithWMClass`** - One-command release process:
-   - Runs `packageDeb` or `packageReleaseDeb`
-   - Automatically applies desktop integration fixes
-   - Interactive task selection
+    - Runs `packageDeb` or `packageReleaseDeb`
+    - Automatically applies desktop integration fixes
+    - Interactive task selection
 
 #### **Impact**
 
 - ✅ **Proper Linux desktop integration** - Apps now show correct icons in docks/taskbars
 - ✅ **Professional appearance** - No more generic Ubuntu wrench icons
-- ✅ **Compliant with FreeDesktop.org standards**
+- ✅ **Compliant with [FreeDesktop.org](https://specifications.freedesktop.org/desktop-entry-spec/1.1/) standards**
 - ✅ **Automated fix** - No manual intervention required
 
 #### **Usage**
@@ -60,14 +60,11 @@ Added custom Gradle tasks to post-process `.deb` packages:
 ```bash
 # For new release builds with proper desktop integration:
 ./gradlew packageDebWithWMClass
-
-# Or run the fix on existing .deb packages:
-./gradlew addStartupWMClassToDebDynamic
 ```
 
 ---
 
-## Generated Project Issues
+## Generated Project Issue if generated with Web-based wizard!
 
 ### Gradle Wrapper Permission Issues (Linux/macOS)
 
@@ -79,11 +76,9 @@ Added custom Gradle tasks to post-process `.deb` packages:
 chmod +x gradlew
 ```
 
-This is a common issue with ZIP files as they don't preserve Unix executable permissions.
-
 ### Windows MSI Upgrade Issues
 
-**Problem**: Windows installer doesn't recognize updates and installs alongside old version
+**Problem**: Windows installer doesn't recognize updates and installs alongside an old version
 
 - **Solution**: Generate and set a permanent upgrade UUID:
 
@@ -100,7 +95,7 @@ Copy the generated UUID and paste it into the `upgradeUuid` field in your `build
 - **Solution**: The generated `proguard-rules.pro` includes comprehensive rules for Kotlin Serialization. If you add custom `@Serializable` classes, ensure they're included:
 
 ```kotlin
-# Add to proguard-rules.pro for custom serializable classes:
+// Add to proguard-rules.pro for custom serializable classes:
 -keep class yourpackage.YourSerializableClass { *; }
 -keep class yourpackage.YourSerializableClass$$serializer { *; }
 ```
