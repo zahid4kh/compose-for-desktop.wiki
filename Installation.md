@@ -38,8 +38,8 @@ Download the `.deb` file from the [release page](https://github.com/zahid4kh/com
 
 ```bash
 # Download and install
-wget https://github.com/zahid4kh/compose-for-desktop/releases/download/1.0.0/composefordesktop_1.0.0_all.deb
-sudo dpkg -i composefordesktop_1.0.0_all.deb
+wget https://github.com/zahid4kh/compose-for-desktop/releases/download/1.0.1/composefordesktop_1.0.1_all.deb
+sudo dpkg -i composefordesktop_1.0.1_all.deb
 
 # Fix dependencies if needed
 sudo apt install -f
@@ -69,31 +69,31 @@ For other Linux distributions or manual installation:
 
 ```bash
 # Download JAR file
-wget https://github.com/zahid4kh/compose-for-desktop/releases/download/1.0.0/composefordesktop-1.0.0.jar
+wget https://github.com/zahid4kh/compose-for-desktop/releases/download/1.0.1/composefordesktop-1.0.1.jar
 
 # Run
-java -jar composefordesktop-1.0.0.jar
+java -jar composefordesktop-1.0.1.jar
 ```
 
 ### Windows Installation
 
-1. Download `composefordesktop-1.0.0.jar` from [releases](https://github.com/zahid4kh/compose-for-desktop/releases)
+1. Download `composefordesktop-1.0.1.jar` from [releases](https://github.com/zahid4kh/compose-for-desktop/releases)
 2. Open Command Prompt or PowerShell
 3. Navigate to download location
 4. Run the application:
 
 ```cmd
-java -jar composefordesktop-1.0.0.jar
+java -jar composefordesktop-1.0.1.jar
 ```
 
 ### macOS Installation
 
-1. Download `composefordesktop-1.0.0.jar` from [releases](https://github.com/zahid4kh/compose-for-desktop/releases)
+1. Download `composefordesktop-1.0.1.jar` from [releases](https://github.com/zahid4kh/compose-for-desktop/releases)
 2. Navigate to download location  
 3. Run the application:
 
 ```bash
-java -jar composefordesktop-1.0.0.jar
+java -jar composefordesktop-1.0.1.jar
 ```
 
 ## Troubleshooting Installation
